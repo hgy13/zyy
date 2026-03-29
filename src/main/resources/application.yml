@@ -1,0 +1,74 @@
+# 应用配置
+server:
+  port: 8080
+  servlet:
+    context-path: /api  # API路径前缀
+
+# Spring配置
+spring:
+  application:
+    name: zyy-performance-system
+  security:
+    user:
+      name: admin       # 设置用户名
+      password: 123456  # 设置密码
+    # 或者直接关闭安全拦截（更方便开发）
+    # 注意：新版Spring Boot 3.x 中，通常推荐使用 permitAll 或在 SecurityConfig 中配置
+
+
+  # 数据源配置 (连接你的performance数据库)
+  #datasource:
+   # driver-class-name: com.mysql.cj.jdbc.Driver
+    #url: jdbc:mysql://localhost:3306/performance?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&useSSL=false
+    #username: hpxzyy  # 根据你的mysql95.txt文件修改
+    #password: hpxzyy01  # 根据你的mysql95.txt文件修改
+
+
+  #测试后可以使用的数据源连接
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/performance?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true
+    username: hpxzyy
+    password: hpxzyy01
+
+  # JPA配置
+  jpa:
+    hibernate:
+      ddl-auto: update  # 开发环境用update，生产环境用none或validate
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+    database-platform: org.hibernate.dialect.MySQL8Dialect
+  
+  # 热重启配置
+  devtools:
+    restart:
+      enabled: true
+      additional-paths: src/main/java
+      exclude: static/**,public/**
+
+# SpringDoc OpenAPI 配置
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+    operations-sorter: method
+    tags-sorter: alpha
+  show-actuator: true
+  default-consumes-media-type: application/json
+  default-produces-media-type: application/json
+  packages-to-scan: com.hpzyy.jx.controller
+
+# 日志配置
+logging:
+  level:
+    com.hpzyy.jx: debug
+    org.hibernate.SQL: debug
+    org.hibernate.type.descriptor.sql.BasicBinder: trace
+  file:
+    name: logs/zyy-system.log
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
+    file: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
