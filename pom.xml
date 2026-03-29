@@ -40,6 +40,8 @@
             <artifactId>spring-boot-starter-security</artifactId>
         </dependency>
         -->
+
+        <!-- Spring Boot已经包含了JSR-303验证，只需添加此依赖 -->
         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-validation</artifactId>
@@ -99,6 +101,7 @@
             <scope>runtime</scope>
         </dependency>
         -->
+
     </dependencies>
 
     <build>
