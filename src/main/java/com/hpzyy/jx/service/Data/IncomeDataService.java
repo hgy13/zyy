@@ -1,3 +1,15 @@
+import com.hpzyy.jx.dto.command.IncomeSummaryUpsertCommand;
+import com.hpzyy.jx.dto.command.SetEffectiveVersionCommand;
+import com.hpzyy.jx.dto.query.IncomeDataQuery;
+import com.hpzyy.jx.dto.query.PageParam;
+import com.hpzyy.jx.dto.response.DataImportResultDTO;
+import com.hpzyy.jx.dto.response.DeptIncomeDataDTO;
+import com.hpzyy.jx.dto.response.DeptIncomeDetailDTO;
+import com.hpzyy.jx.dto.response.PageResult;
+import org.springframework.web.multipart.MultipartFile;
+
+import java.util.List;
+
 public interface IncomeDataService {
     /**
      * 方式1：手工创建或更新科室收入汇总数据

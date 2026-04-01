@@ -1,8 +1,9 @@
 package com.hpzyy.jx.dto.command;
 
 
+import jakarta.validation.constraints.NotNull;
 import lombok.Data;
-import javax.validation.constraints.NotNull;
+//import javax.validation.constraints.NotNull;
 
 /**
  * 用户更新命令

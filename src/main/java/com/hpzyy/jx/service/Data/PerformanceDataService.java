@@ -1,3 +1,13 @@
+package com.hpzyy.jx.service.Data;
+
+import com.hpzyy.jx.dto.command.PerformanceDataSubmitCommand;
+import com.hpzyy.jx.dto.query.PageParam;
+import com.hpzyy.jx.dto.query.PageResult;
+import com.hpzyy.jx.dto.query.PerformanceDataQuery;
+import com.hpzyy.jx.service.Data.PerformanceDataDTO;
+
+import java.util.List;
+
 public interface PerformanceDataService {
     /**
      * 手工录入或导入绩效数据（如门诊量、满意度得分等KPI实际值）

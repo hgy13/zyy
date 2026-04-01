@@ -28,4 +28,10 @@ public class ApprovalTaskProcessCommand {
     private String nextHandler; // 角色或具体用户
 
     private Boolean requireResubmit = false; // 是否需要重新提交
+
+    public double getApprovalId() {
+    }
+
+    public short getCurrentLevel() {
+    }
 }

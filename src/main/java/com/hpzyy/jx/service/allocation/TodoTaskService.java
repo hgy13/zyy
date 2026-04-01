@@ -1,3 +1,10 @@
+package com.hpzyy.jx.service.allocation;
+
+import com.hpzyy.jx.dto.command.TodoTaskCreateCommand;
+import com.hpzyy.jx.dto.response.TodoTaskDTO;
+
+import java.util.List;
+
 public interface TodoTaskService {
     /**
      * 获取当前用户的待办任务列表
@@ -16,4 +23,7 @@ public interface TodoTaskService {
      * 供 `PerformanceAllocationService.submitGroupAllocation` 和 `ApprovalProcessService` 调用，根据审核级别定义自动生成待办。
      */
     Integer createTodoTask(TodoTaskCreateCommand command);
+
+    class KpiAchievementQuery {
+    }
 }

@@ -34,7 +34,11 @@ public enum AuditOperationType {
     private final String name;
 
     AuditOperationType(String code, String name) {
-        this.code = code;
-        this.name = name;
+
+    }
+
+    public class VIEW_APPROVAL_DETAIL {
+        public static String name() {
+        }
     }
 }

@@ -10,6 +10,12 @@ public enum AuditEntityType {
     SYSTEM_ROLE,        // 系统角色 (对应 system_role_dict 表)
     DEPARTMENT,         // 部门 (对应 department 表)
     ACCOUNTING_DEPT,    // 核算部门 (对应 accounting_dept 表)
-    KPI,                // 指标 (对应 kpi 表)
+    KPI,
+    ;                // 指标 (对应 kpi 表)
     // ... 可根据需要添加其他实体
+
+    public class PERFORMANCE_ALLOCATION_APPROVAL {
+        public static short name() {
+        }
+    }
 }
